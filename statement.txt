@@ -1,0 +1,19 @@
+Statement.txt (Project Problem Statement)
+
+Project Title: Bus Reservation System
+
+Problem Statement:
+In the current scenario of the travel industry, the manual reservation process is time-consuming and involves errors. There is an urgent requirement to develop a sophisticated and automated reservation system to efficiently manage complex operations such as route management, seat management, and scheduling to ensure a smooth experience for the customer
+
+Project Objectives:
+
+Practical Application: The application of theoretical knowledge of programming to a practical problem in travel.
+
+Functional Development: The development of a functional software application that could automate the main activities of a bus transport company.
+
+Problem Solving: The application of knowledge of Informatics Practices (Python and Pandas) to a practical problem in travel.
+
+Documentation: The application of good writing and presentation skills in a comprehensive development process.
+
+Scope:
+The system is concerned with managing bus data such as routes, times, and frequencies, and passenger transactions such as bookings, cancellations, and sales reports, through a flat file database system using CSV files.
